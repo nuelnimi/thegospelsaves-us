@@ -1,0 +1,9 @@
+# Extra safety: this folder must never be reachable from a browser.
+# (It normally sits outside the website folder; this blocks it even if the domain is pointed one level too high.)
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

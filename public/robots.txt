@@ -1,0 +1,4 @@
+User-agent: *
+# Thank-you pages PayPal sends buyers to, and the server scripts: keep them out of search results
+Disallow: /dlx1045-verified-download/
+Disallow: /api/

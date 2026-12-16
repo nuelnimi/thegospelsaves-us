@@ -1,0 +1,21 @@
+/* Red band at the top (same red as the home page) so the white menu stays readable */
+.gallery-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 26rem;
+  padding: 6rem 1.25rem 3rem;
+  background: var(--color-red);
+  color: var(--color-white);
+  text-align: center;
+}
+.gallery-hero h1 {
+  font-size: 4.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (max-width: 900px) {
+  .gallery-hero { min-height: 260px; padding: 110px 20px 40px; }
+  .gallery-hero h1 { font-size: 38px; }
+}

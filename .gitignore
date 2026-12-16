@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Secrets and paid content: never commit
+server-private/config.php
+server-private/songs/*
+!server-private/songs/.gitkeep
+
+# Local secrets
+.env
+
+# Generated before dev/build
+public/api/gospel-strings.json
+public/api/languages.json
+
+# Saved translations made on the server
+server-private/cache/
+
+# Local copy of what is on the IONOS server (includes config.php with the key, and the paid songs)
+upload/
+
+# Test files from the PayPal sandbox and other local scratch
+*.local.*

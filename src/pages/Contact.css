@@ -1,0 +1,193 @@
+/* Red band at the top (same as the Gallery page) */
+.contact-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 26rem;
+  padding: 6rem 1.25rem 3rem;
+  background: var(--color-red);
+  color: var(--color-white);
+  text-align: center;
+}
+.contact-hero h1 { font-size: 4.375rem; font-weight: 700; line-height: 1.2; }
+.contact-hero p { max-width: 46rem; margin-top: 1.25rem; font-size: 1.375rem; line-height: 1.6; opacity: 0.95; }
+
+/* Shared section headings (same style as "Radio Airplay Chart") */
+.contact__heading {
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 3.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: center;
+}
+.contact__subheading { margin-top: 0.75rem; color: #6b7280; font-size: 1.25rem; text-align: center; }
+
+/* Useful Information cards */
+.contact-info { padding: 6rem 1.5rem 3rem; background: var(--color-white); }
+.contact-info__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 22rem));
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.contact-info__card > a,
+.contact-info__card > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 2.5rem 1.75rem;
+  border-radius: 1rem;
+  background: var(--color-white);
+  box-shadow: 0 0.75rem 2.25rem rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.contact-info__card > a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2.5rem rgba(234, 51, 35, 0.15);
+}
+.contact-info__icon {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: #fdeceb;
+  color: var(--color-red-bright);
+  font-size: 1.5rem;
+}
+.contact-info__card h3 {
+  margin-top: 1.25rem;
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 400;
+}
+.contact-info__card p {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.75rem;
+  color: #4b5563;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Prayer Requests form */
+.contact-form-section { padding: 4rem 1.5rem 7rem; background: var(--color-white); }
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 50rem;
+  margin: 2.75rem auto 0;
+}
+.contact-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.contact-form label { display: flex; flex-direction: column; gap: 0.5rem; }
+.contact-form label > span { color: #374151; font-size: 1.0625rem; font-weight: 500; }
+.contact-form abbr { color: var(--color-red-bright); text-decoration: none; }
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background: #f9fafb;
+  color: #111827;
+  font: inherit;
+  font-size: 1.0625rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+.contact-form textarea { resize: vertical; min-height: 10rem; }
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--color-red-bright);
+  background: var(--color-white);
+  box-shadow: 0 0 0 3px rgba(234, 51, 35, 0.15);
+  outline: none;
+}
+.contact-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-form__send {
+  align-self: flex-start;
+  height: 3.5rem;
+  padding: 0 2.5rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: var(--color-red-bright);
+  color: var(--color-white);
+  font: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+.contact-form__send:hover { filter: brightness(1.08); }
+.contact-form__send:disabled { opacity: 0.7; cursor: wait; }
+.contact-form__note { padding: 1rem 1.25rem; border-radius: 0.5rem; font-size: 1.0625rem; line-height: 1.6; }
+.contact-form__note.is-ok { background: #ecfdf3; color: #166534; }
+.contact-form__note.is-error { background: #fdeceb; color: #991b1b; }
+.contact-form__note a { text-decoration: underline; }
+
+/* "Gospel to the World" band over the world map */
+.contact-band {
+  padding: 7rem 1.5rem;
+  background:
+    linear-gradient(90deg, rgba(16, 33, 54, 0.92), rgba(16, 33, 54, 0.75) 60%, rgba(16, 33, 54, 0.55)),
+    url('/images/world-map.jpg') center / cover no-repeat,
+    var(--color-navy);
+  color: var(--color-white);
+}
+.contact-band__inner { max-width: 78rem; margin: 0 auto; }
+.contact-band__eyebrow { font-size: 1.25rem; font-weight: 700; }
+.contact-band__line {
+  display: block;
+  width: 5.5rem;
+  height: 0.25rem;
+  margin-top: 1rem;
+  border-radius: 2px;
+  background: var(--color-red-bright);
+}
+.contact-band__title {
+  margin-top: 1.5rem;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 400;
+  line-height: 1.15;
+}
+.contact-band__text { max-width: 44rem; margin-top: 1.5rem; font-size: 1.3125rem; line-height: 1.7; opacity: 0.95; }
+.contact-band__button {
+  display: inline-flex;
+  align-items: center;
+  height: 3.75rem;
+  margin-top: 2.5rem;
+  padding: 0 2.25rem;
+  border-radius: 0.375rem;
+  background: var(--color-red-bright);
+  font-size: 1.1875rem;
+  font-weight: 500;
+  transition: filter 0.2s ease;
+}
+.contact-band__button:hover { filter: brightness(1.08); }
+
+@media (max-width: 900px) {
+  .contact-hero { min-height: 260px; padding: 110px 20px 40px; }
+  .contact-hero h1 { font-size: 38px; }
+  .contact-hero p { font-size: 17px; }
+  .contact__heading { font-size: 30px; }
+  .contact__subheading { font-size: 16px; }
+  .contact-info { padding: 56px 16px 24px; }
+  .contact-info__cards { grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+  .contact-info__card p { font-size: 16px; }
+  .contact-form-section { padding: 40px 16px 64px; }
+  .contact-form__row { grid-template-columns: 1fr; }
+  .contact-form label > span, .contact-form input, .contact-form textarea { font-size: 16px; }
+  .contact-form__send { align-self: stretch; height: 52px; font-size: 17px; }
+  .contact-band { padding: 64px 20px; }
+  .contact-band__title { font-size: 34px; }
+  .contact-band__text { font-size: 16px; }
+  .contact-band__button { height: 52px; font-size: 16px; }
+}

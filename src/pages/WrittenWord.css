@@ -1,0 +1,82 @@
+/* Dark hero with the open-Bible photo (shared look for inner pages) */
+.page-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 51.25rem;
+  background:
+    linear-gradient(rgba(30, 48, 38, 0.55), rgba(30, 48, 38, 0.55)),
+    var(--page-hero-image, none) center / cover no-repeat,
+    var(--color-hero-green);
+  color: var(--color-white);
+}
+.page-hero h1 {
+  font-size: 3.4375rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Gospel page: photo only (713px tall at full width); the card below is pulled up over it */
+.page-hero--behind-card {
+  /* Stand-in photo cut from the old site's screenshot; it is already darkened, so no tint.
+     When the real photo arrives, put it in public/images and add the tint back. */
+  --page-hero-image: url('/images/gospel-hero-placeholder.jpg');
+  min-height: 44.5625rem;
+  background: var(--page-hero-image) center / cover no-repeat, var(--color-hero-green);
+}
+
+.written-word {
+  position: relative;
+  width: 65.0625rem;
+  max-width: calc(100% - 2rem);
+  /* starts 106px below the top of the page, overlapping the photo */
+  margin: calc(6.625rem - 44.5625rem) auto 0;
+  padding: 3.125rem 1.875rem 5rem;
+  background: linear-gradient(135deg, #fffdfd, #fffcfc);
+  font-size: 1.2375rem;
+  line-height: 2.4375rem;
+  color: var(--color-text);
+}
+.written-word__title {
+  text-align: center;
+  color: var(--color-red-title);
+  font-size: 2.4375rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+.written-word__subtitle {
+  margin: 1.875rem 0 2.125rem;
+  text-align: center;
+  color: var(--color-heading);
+  font-size: 1.4375rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+.written-word p { margin-bottom: 2.4375rem; text-align: justify; }
+.written-word .written-word__status {
+  margin: -1rem 0 1.5rem;
+  text-align: center;
+  font-size: 1rem;
+  font-style: italic;
+  color: #6b7280;
+}
+.written-word p:first-of-type { text-align: left; margin-bottom: 1.375rem; }
+
+@media (max-width: 900px) {
+  .page-hero { min-height: 420px; }
+  .page-hero h1 { font-size: 40px; }
+  .page-hero--behind-card { min-height: 360px; }
+  .written-word {
+    margin-top: -260px;
+    max-width: calc(100% - 24px);
+    padding: 36px 18px 48px;
+    font-size: 17px;
+    line-height: 1.9;
+  }
+  .written-word__title { font-size: 30px; }
+  .written-word__subtitle { font-size: 19px; margin: 18px 0 24px; }
+  .written-word p { text-align: left; margin-bottom: 24px; }
+}

@@ -1,0 +1,83 @@
+/* Bright red band with a see-through, lighter card in the middle */
+.jango {
+  padding: 4rem 1.25rem;
+  background: var(--color-red-bright);
+  color: var(--color-white);
+  text-align: center;
+}
+.jango__card {
+  max-width: 60.5rem;
+  margin: 0 auto;
+  padding: 3.125rem 2.5rem 3.125rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 2rem;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+  box-shadow: 0 1.25rem 3.125rem rgba(120, 10, 0, 0.3);
+}
+
+.jango__image {
+  display: block;
+  width: 100%;  /* fills the card so the Jango page is easy to read */
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  box-shadow: 0 0.75rem 1.75rem rgba(80, 0, 0, 0.35);
+  transition: transform 0.25s ease;
+}
+.jango__image:hover { transform: translateY(-3px); }
+.jango__image img { display: block; width: 100%; height: auto; }
+
+.jango__title {
+  margin-top: 3.25rem;
+  color: #142134;
+  font-size: 2.625rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.jango__text {
+  max-width: 54.375rem;
+  margin: 1.25rem auto 0;
+  font-family: var(--font-contact);
+  font-size: 1.25rem;
+  line-height: 2.0625rem;
+}
+
+.jango__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3.25rem;
+  height: 4.25rem;
+  padding: 0 3.125rem;
+  border-radius: 2.125rem;
+  background: var(--color-red-bright);
+  box-shadow: 0 0.5rem 1.5rem rgba(120, 10, 0, 0.3);
+  font-family: var(--font-contact);
+  font-size: 1.25rem;
+  font-weight: 700;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+.jango__button:hover { filter: brightness(1.08); transform: translateY(-2px); }
+
+.jango__note {
+  max-width: 32.5rem;
+  margin: 2.75rem auto 0;
+  padding: 1.5rem 1.5rem 1.625rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  font-family: var(--font-contact);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+.jango__note strong { display: block; font-weight: 700; }
+
+@media (max-width: 900px) {
+  .jango { padding: 40px 14px; }
+  .jango__card { padding: 28px 18px 32px; border-radius: 22px; }
+  .jango__title { margin-top: 28px; font-size: 28px; }
+  .jango__text { font-size: 16px; line-height: 1.7; }
+  .jango__button { margin-top: 28px; height: 54px; padding: 0 32px; font-size: 17px; }
+  .jango__note { margin-top: 28px; font-size: 15px; padding: 16px; }
+}

@@ -1,0 +1,112 @@
+.airplay-chart {
+  padding: 4.25rem 1.25rem 5.5rem;
+  background: var(--color-white);
+  text-align: center;
+}
+.airplay-chart__title {
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 4.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.airplay-chart__underline {
+  display: block;
+  width: 7.25rem;
+  height: 0.1875rem;
+  margin: 1rem auto 0;
+  border-radius: 2px;
+  background: #e15241;
+}
+.airplay-chart__subtitle {
+  margin-top: 1rem;
+  color: #6b7280;
+  font-size: 1.3125rem;
+}
+
+.airplay-chart__cards {
+  display: grid;
+  grid-template-columns: repeat(4, 19.6875rem);
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.airplay-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.125rem 2.25rem 2.125rem;
+  border: 2px solid #f0a9a7;
+  border-radius: 0.875rem;
+  background: var(--color-white);
+  box-shadow: 0 0.125rem 0.375rem rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.airplay-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.75rem rgba(221, 82, 76, 0.18);
+}
+.airplay-card__icon {
+  display: grid;
+  place-items: center;
+  width: 4.375rem;
+  height: 4.375rem;
+  border-radius: 50%;
+  color: var(--color-white);
+  font-size: 1.375rem;
+}
+.airplay-card__name {
+  margin-top: 1.875rem;
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.airplay-card__price {
+  margin-top: 1.5rem;
+  color: #6b7280;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.airplay-card__label {
+  margin-top: 1.25rem;
+  color: #6b7280;
+  font-size: 1.3125rem;
+}
+.airplay-card__button {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 3.625rem;
+  margin-top: auto;
+  border-radius: 0.375rem;
+  background: #dd524c;
+  color: var(--color-white);
+  font-size: 1.3125rem;
+  font-weight: 500;
+  transition: filter 0.2s ease;
+}
+/* keeps a gap above the button even when the card is short */
+.airplay-card__label { margin-bottom: 3.375rem; }
+.airplay-card__button:hover { filter: brightness(1.08); }
+
+@media (max-width: 1100px) {
+  .airplay-chart__cards { grid-template-columns: repeat(2, minmax(0, 19.6875rem)); }
+}
+@media (max-width: 900px) {
+  .airplay-chart { padding: 48px 16px 56px; }
+  .airplay-chart__title { font-size: 34px; }
+  .airplay-chart__subtitle { font-size: 16px; }
+  .airplay-chart__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+  .airplay-card { padding: 22px 14px; }
+  .airplay-card__icon { width: 54px; height: 54px; font-size: 18px; }
+  .airplay-card__name { margin-top: 16px; font-size: 20px; }
+  .airplay-card__price { margin-top: 10px; font-size: 28px; }
+  .airplay-card__label { margin: 8px 0 20px; font-size: 15px; }
+  .airplay-card__button { height: 46px; font-size: 16px; }
+}
+@media (max-width: 420px) {
+  .airplay-chart__cards { grid-template-columns: 1fr; }
+}

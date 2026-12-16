@@ -1,0 +1,39 @@
+/*
+  Design tokens: exact colours and fonts measured from the original WordPress site.
+  Change a value here and it changes everywhere.
+*/
+:root {
+  /* SIZE OF EVERYTHING. 1 = the original site's size on a 1920px-wide screen.
+     Sizes shrink smoothly on smaller screens. Use 0.9 for 10% smaller, 1.1 for 10% bigger. */
+  --site-scale: 0.85;
+
+  /* Brand colours */
+  --color-red: #a42115;          /* home hero background */
+  --color-red-bright: #ea3323;   /* "Listen Now" button */
+  --color-red-title: #ff0000;    /* "THE GOSPEL" page titles */
+  --color-navy: #102136;         /* footer background */
+  --color-navy-dark: #0d1c2f;    /* footer copyright bar */
+  --color-icon-accent: #d9786a;  /* footer contact icons */
+  --color-hero-green: #26392e;   /* Written Word hero (behind the Bible photo) */
+
+  /* Text */
+  --color-text: #374151;
+  --color-heading: #000000;
+  --color-white: #ffffff;
+
+  /* Lines */
+  --color-divider-light: rgba(255, 255, 255, 0.1);
+
+  /* Fonts */
+  --font-main: 'Ubuntu', sans-serif;
+  --font-contact: Arial, Helvetica, sans-serif;
+  --font-display: 'Yeseva One', Georgia, serif;  /* song titles */
+
+  /* The old site's headings were drawn extra-heavy (weight 900 on a 700 font).
+     A thin outline in the text colour reproduces that exact thickness. */
+  --heavy-stroke: 0.035em;
+
+  /* Layout */
+  --container-width: 71.25rem;
+  --header-height: 3.6875rem;
+}

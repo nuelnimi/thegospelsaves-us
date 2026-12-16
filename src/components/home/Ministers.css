@@ -1,0 +1,168 @@
+.ministers {
+  padding: 6.5rem 1.5rem 7rem;
+  background: linear-gradient(180deg, #fbf8f6, #f3ece8);
+  text-align: center;
+}
+.ministers__title {
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 4.25rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.ministers__underline {
+  display: block;
+  width: 7.25rem;
+  height: 0.1875rem;
+  margin: 1rem auto 0;
+  border-radius: 2px;
+  background: #e15241;
+}
+
+.ministers__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3.25rem;
+  max-width: 90rem;
+  margin: 3.5rem auto 0;
+  text-align: left;
+}
+
+.minister {
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: var(--color-white);
+  box-shadow: 0 0.75rem 2.25rem rgba(80, 40, 20, 0.1);
+}
+
+/* Photo with the name and role written over a dark fade */
+.minister__photo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, #2b2f3a, #12151c);
+}
+.minister__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+.minister__placeholder { margin-bottom: 4rem; color: rgba(255, 255, 255, 0.18); font-size: 7rem; }
+.minister__caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 4rem 1.25rem 1.25rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.35) 55%, transparent);
+  color: var(--color-white);
+}
+.minister__name {
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.minister__role {
+  margin-top: 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  opacity: 0.92;
+}
+
+.minister__body { padding: 2rem 2.25rem 2.5rem; }
+.minister__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  color: #4b5563;
+  font-size: 1rem;
+}
+.minister__meta li { display: flex; align-items: center; gap: 0.5rem; }
+.minister__meta svg { flex: 0 0 auto; font-size: 1.125rem; color: #4b5563; }
+
+.minister__heading {
+  margin-top: 1.75rem;
+  color: #111827;
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.minister__pill {
+  display: inline-block;
+  margin-top: 0.875rem;
+  padding: 0.3rem 0.875rem;
+  border-radius: 999px;
+  background: #f9e3e3;
+  color: #b91c1c;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.minister__track {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.75rem;
+  padding: 1.125rem 1.25rem;
+  border-radius: 0.875rem;
+  background: #f9fafb;
+}
+.minister__track-title {
+  color: #111827;
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.minister__track-name { margin-top: 0.125rem; color: #4b5563; font-size: 1rem; }
+.minister__track-length {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 0 0 auto;
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.minister__bio {
+  margin-top: 0.875rem;
+  color: #4b5563;
+  font-size: 1.25rem;
+  line-height: 1.75;
+}
+
+/* On the Gallery page the title is in the red band above, so the cards start sooner */
+.ministers--no-title { padding-top: 4rem; }
+.ministers--no-title .ministers__grid { margin-top: 0; }
+
+/* Link to the minister's language page */
+.minister__page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.375rem;
+  border-radius: 999px;
+  background: var(--color-red-bright);
+  color: var(--color-white);
+  font-size: 1rem;
+  font-weight: 500;
+  transition: filter 0.2s ease;
+}
+.minister__page-link:hover { filter: brightness(1.08); }
+
+@media (max-width: 900px) {
+  .ministers { padding: 56px 16px 64px; }
+  .ministers__title { font-size: 34px; }
+  .ministers__grid { grid-template-columns: 1fr; gap: 28px; margin-top: 32px; }
+  .ministers--no-title { padding-top: 32px; }
+  .ministers--no-title .ministers__grid { margin-top: 0; }
+  .minister__name { font-size: 22px; }
+  .minister__role { font-size: 16px; }
+  .minister__body { padding: 22px 20px 26px; }
+  .minister__meta { font-size: 14px; }
+  .minister__heading, .minister__track-title { font-size: 19px; }
+  .minister__bio { font-size: 16px; }
+}

@@ -1,0 +1,85 @@
+.love-gift {
+  /* A full section of its own: generous space above and below */
+  padding: 7rem 2.5rem 7.5rem;
+  background: #f3f4f6;
+  text-align: center;
+}
+.love-gift__title {
+  color: var(--color-red-bright);
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.love-gift__amounts {
+  display: grid;
+  grid-template-columns: repeat(3, 22.5rem);
+  justify-content: center;
+  gap: 1.5rem 1.375rem;
+  margin-top: 3.25rem;
+}
+.love-gift__option {
+  height: 4.375rem;
+  border: 2px solid var(--color-red-bright);
+  border-radius: 0.625rem;
+  background: var(--color-white);
+  color: var(--color-red-bright);
+  font-family: var(--font-main);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+button.love-gift__option:hover { background: #fdeceb; }
+/* The chosen amount turns solid red */
+.love-gift__option[aria-pressed='true'],
+.love-gift__custom:not(:placeholder-shown) {
+  background: var(--color-red-bright);
+  color: var(--color-white);
+}
+
+.love-gift__custom {
+  width: 100%;
+  padding: 0 1rem;
+  text-align: center;
+  font-weight: 500;
+  cursor: text;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.love-gift__custom::placeholder { color: rgba(234, 51, 35, 0.7); font-weight: 500; }
+.love-gift__custom::-webkit-outer-spin-button,
+.love-gift__custom::-webkit-inner-spin-button { appearance: none; margin: 0; }
+.love-gift__custom:focus { outline: 3px solid rgba(234, 51, 35, 0.25); outline-offset: 1px; }
+
+.love-gift__donate {
+  display: block;
+  width: 100%;
+  height: 4.5rem;
+  margin: 3rem auto 0;
+  border: 0;
+  border-radius: 0.375rem;
+  background: var(--color-red-bright);
+  color: var(--color-white);
+  font-family: var(--font-main);
+  font-size: 1.3125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+.love-gift__donate:hover { filter: brightness(1.08); }
+
+.love-gift__message {
+  margin-top: 0.875rem;
+  color: #374151;
+  font-size: 1.0625rem;
+}
+
+@media (max-width: 900px) {
+  .love-gift { padding: 64px 16px 72px; }
+  .love-gift__title { font-size: 30px; }
+  .love-gift__amounts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 32px; }
+  .love-gift__option { height: 56px; font-size: 17px; }
+  .love-gift__donate { height: 58px; font-size: 18px; margin-top: 28px; }
+}

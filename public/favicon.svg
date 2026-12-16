@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#fff"/>
+  <!-- cross -->
+  <rect x="234" y="44" width="44" height="320" rx="6" fill="#ea3323"/>
+  <rect x="160" y="118" width="192" height="44" rx="6" fill="#ea3323"/>
+  <!-- open Bible: two swept pages on each side, meeting under the cross -->
+  <g fill="none" stroke="#ea3323" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <g id="side">
+      <path d="M256 400 C 210 350 150 330 72 334 C 92 322 106 310 118 294"/>
+      <path d="M256 428 C 200 390 124 380 38 392"/>
+    </g>
+    <use href="#side" transform="translate(512 0) scale(-1 1)"/>
+  </g>
+</svg>

@@ -1,0 +1,285 @@
+/* Shared by the pay page (/download/<song>) and the thank-you page (/dlx1045-verified-download/<song>) */
+.pay-page {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 9rem 1.25rem 6rem;
+  background: linear-gradient(180deg, var(--color-red) 0, var(--color-red) 22rem, #f8fafc 22rem);
+}
+.pay-page__card {
+  position: relative;
+  width: 100%;
+  max-width: 40rem;
+  padding: 3rem 2.75rem 2.5rem;
+  border-radius: 1.5rem;
+  background: var(--color-white);
+  box-shadow: 0 1.25rem 3.5rem rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.pay-page__back {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 0.875rem;
+  border: 0;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: #374151;
+  font: inherit;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+.pay-page__back:hover { background: #e5e7eb; }
+.pay-page__cover {
+  width: 13rem;
+  height: 13rem;
+  margin: 1rem auto 0;
+  border-radius: 1rem;
+  object-fit: cover;
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.18);
+}
+.pay-page__title {
+  margin-top: 2rem;
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.pay-page__subtitle { margin-top: 0.75rem; color: var(--color-red-bright); font-size: 1.375rem; font-weight: 700; }
+.pay-page__text { margin-top: 1.25rem; color: #4b5563; font-size: 1.125rem; line-height: 1.7; }
+.pay-page__paypal { margin: 2.25rem auto 0; max-width: 26rem; }
+.pay-page__soon { padding: 1rem 1.25rem; border-radius: 0.5rem; background: #fdeceb; color: #991b1b; }
+.pay-page__later {
+  margin-top: 1.25rem;
+  padding: 0.625rem 1.25rem;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  background: none;
+  color: #4b5563;
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.pay-page__later:hover { background: #f9fafb; }
+.pay-page__note { margin-top: 1.75rem; color: #6b7280; font-size: 1rem; line-height: 1.6; }
+
+/* PayPal's buttons and the plain-link fallback */
+.paypal-button__loading { color: #6b7280; font-size: 1rem; }
+.paypal-button__fallback {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #6b7280;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+}
+.paypal-button__fallback.is-main {
+  display: block;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: #ffc439;
+  color: #111;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Thank-you page */
+.verified__emoji { font-size: 3.5rem; line-height: 1; }
+.verified__progress {
+  height: 0.5rem;
+  margin: 1.5rem auto 0;
+  max-width: 22rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #f3f4f6;
+}
+.verified__progress span {
+  display: block;
+  height: 100%;
+  background: var(--color-red-bright);
+  transition: width 1s linear;
+}
+.verified__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-top: 2rem;
+  padding: 1rem 2.25rem;
+  border-radius: 0.5rem;
+  background: var(--color-red-bright);
+  color: var(--color-white);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  transition: filter 0.2s ease;
+}
+.verified__button:hover { filter: brightness(1.08); }
+.verified__help { margin-top: 1.5rem; padding: 1rem 1.25rem; border-radius: 0.5rem; background: #fdeceb; color: #991b1b; line-height: 1.6; }
+.verified__help a { text-decoration: underline; }
+.verified__home { display: inline-block; margin-top: 2rem; color: #6b7280; text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .pay-page { padding: 110px 14px 48px; background: linear-gradient(180deg, var(--color-red) 0, var(--color-red) 240px, #f8fafc 240px); }
+  .pay-page__card { padding: 64px 20px 28px; }
+  .pay-page__cover { width: 160px; height: 160px; }
+  .pay-page__title { font-size: 28px; }
+  .pay-page__subtitle { font-size: 18px; }
+  .pay-page__text { font-size: 16px; }
+}
+
+/* ===== Pay page (/download/<song>) ===== */
+.checkout { padding-bottom: 7rem; background: #f8fafc; }
+
+/* Red band with the title (the menu sits on top of it) */
+.checkout__band {
+  position: relative;
+  padding: 8.5rem 1.5rem 11rem;
+  background: var(--color-red);
+  color: var(--color-white);
+  text-align: center;
+}
+.checkout__back {
+  position: absolute;
+  top: 6.25rem;
+  left: max(1.5rem, calc(50% - 39rem));
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+  font: inherit;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.checkout__back:hover { background: rgba(255, 255, 255, 0.2); }
+.checkout__title {
+  max-width: 50rem;
+  margin: 1.5rem auto 0;
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1.15;
+}
+.checkout__subtitle { margin-top: 1rem; font-size: 1.375rem; opacity: 0.92; }
+
+/* White card overlapping the band: song on the left, purchase on the right */
+.checkout__card {
+  position: relative;  /* sits on top of the red band */
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  max-width: 78rem;
+  margin: -7.5rem auto 0;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: var(--color-white);
+  box-shadow: 0 1.5rem 4rem rgba(17, 24, 39, 0.14);
+}
+
+.checkout__song {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3.5rem 3rem;
+  background: linear-gradient(180deg, #fdf4ef, #fbe9e4);
+  text-align: center;
+}
+.checkout__cover {
+  width: 100%;
+  max-width: 24rem;
+  aspect-ratio: 1;
+  border-radius: 1rem;
+  object-fit: cover;
+  background: var(--color-white);
+  box-shadow: 0 1.25rem 2.5rem rgba(127, 29, 29, 0.22);
+}
+.checkout__song-title {
+  margin-top: 2rem;
+  color: #111729;
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.checkout__details {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 24rem;
+  margin-top: 1.75rem;
+}
+.checkout__details li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.125rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.75);
+  color: #6b7280;
+  font-size: 1rem;
+  text-align: left;
+}
+.checkout__details svg { color: var(--color-red-bright); font-size: 1.125rem; }
+.checkout__details strong { color: #111729; font-weight: 500; }
+
+.checkout__buy { padding: 3.5rem 3.5rem 3rem; }
+.checkout__price {
+  color: #111729;
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.checkout__price span { margin-left: 0.5rem; color: #6b7280; font-size: 1.125rem; font-weight: 400; }
+.checkout__text { margin-top: 1.5rem; color: #4b5563; font-size: 1.125rem; line-height: 1.7; }
+.checkout__includes-title { margin-top: 2rem; color: #111729; font-size: 1.25rem; font-weight: 700; }
+.checkout__includes { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.checkout__includes li { display: flex; align-items: flex-start; gap: 0.75rem; color: #374151; font-size: 1.0625rem; line-height: 1.5; }
+.checkout__includes svg {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0.25rem;
+  border-radius: 50%;
+  background: #fdeceb;
+  color: var(--color-red-bright);
+}
+.checkout__paypal {
+  margin-top: 2.25rem;
+  padding: 1.5rem 1.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: #fcfcfd;
+  text-align: center;
+}
+/* PayPal draws its buttons left-aligned inside its own frame: make the frame button-sized and centre it */
+.checkout__paypal .paypal-button > div { max-width: 300px; margin: 0 auto; text-align: left; }
+.checkout__soon { padding: 1rem 1.25rem; border-radius: 0.5rem; background: #fdeceb; color: #991b1b; }
+.checkout__secure { display: flex; align-items: center; gap: 0.5rem; margin-top: 1.25rem; color: #6b7280; font-size: 0.9375rem; }
+.checkout__secure svg { flex: none; color: #16a34a; }
+.checkout__note { margin-top: 0.75rem; color: #6b7280; font-size: 0.9375rem; line-height: 1.6; }
+
+@media (max-width: 900px) {
+  .checkout { padding-bottom: 48px; }
+  .checkout__band { padding: 104px 18px 120px; }
+  .checkout__back { position: static; }
+  .checkout__title { margin-top: 18px; font-size: 32px; }
+  .checkout__subtitle { font-size: 17px; }
+  .checkout__card { grid-template-columns: 1fr; margin: -88px 14px 0; border-radius: 18px; }
+  .checkout__song { padding: 28px 20px; }
+  .checkout__cover { max-width: 260px; }
+  .checkout__song-title { margin-top: 20px; font-size: 26px; }
+  .checkout__details li { font-size: 15px; }
+  .checkout__buy { padding: 28px 20px 24px; }
+  .checkout__price { font-size: 40px; }
+  .checkout__price span { font-size: 16px; }
+  .checkout__text, .checkout__includes li { font-size: 16px; }
+  .checkout__paypal { padding: 16px 12px 10px; }
+}

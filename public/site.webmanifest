@@ -1,0 +1,12 @@
+{
+  "name": "God Will Provide Outreach Ministry – The Gospel Saves Us Nigeria",
+  "short_name": "Gospel Nigeria",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#a42115",
+  "background_color": "#ffffff",
+  "display": "browser",
+  "start_url": "/"
+}

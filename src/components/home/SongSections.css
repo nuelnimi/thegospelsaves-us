@@ -1,0 +1,69 @@
+.song-sections { padding: 1.25rem 1.25rem 5rem; background: var(--color-white); }
+
+.song-section {
+  display: grid;
+  grid-template-columns: 40rem 1fr;
+  align-items: center;
+  gap: 6rem;
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 3.75rem 0;
+}
+
+/* Flyer in a white rounded card with a soft shadow */
+.song-section__flyer {
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: var(--color-white);
+  box-shadow: 0 0.5rem 2.25rem rgba(0, 0, 0, 0.1);
+}
+.song-section__flyer > img { display: block; width: 100%; height: auto; }
+.song-section__flyer-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  aspect-ratio: 1;
+  background: #f3f4f6;
+  color: #9ca3af;
+  font-size: 1rem;
+}
+.song-section__flyer-placeholder img { width: 5rem; height: auto; opacity: 0.6; }
+
+.song-section__info { text-align: center; }
+.song-section__title {
+  color: #1f2937;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.song-section__singer {
+  margin: 1.5rem 0 3.5rem;
+  color: #6b7280;
+  font-size: 1.375rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Link to the song's own page (/yoruba, /hausa, /igbo) */
+.song-section__page-link {
+  display: inline-block;
+  margin-top: 2.25rem;
+  color: var(--color-red-bright);
+  font-size: 1.1875rem;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s ease;
+}
+.song-section__page-link:hover { border-color: currentColor; }
+
+@media (max-width: 900px) {
+  .song-sections { padding: 0 16px 40px; }
+  .song-section { grid-template-columns: 1fr; gap: 32px; padding: 32px 0; }
+  .song-section__flyer { max-width: 560px; width: 100%; margin: 0 auto; padding: 16px; }
+  .song-section__title { font-size: 32px; }
+  .song-section__singer { font-size: 17px; margin: 12px 0 28px; }
+  .song-section__page-link { margin-top: 24px; font-size: 16px; }
+}

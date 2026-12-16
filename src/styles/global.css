@@ -1,0 +1,36 @@
+/* Base styles shared by every page. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+/* All sizes are in rem, so this one line scales the whole site:
+   16px on a 1920px-wide screen, proportionally smaller below that (never under 11px). */
+html {
+  scroll-behavior: smooth;
+  font-size: clamp(11px, calc(0.8408vw * var(--site-scale)), calc(16px * var(--site-scale)));
+}
+body {
+  font-family: var(--font-main);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, p { margin: 0; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+ul { list-style: none; margin: 0; padding: 0; }
+
+/* Extra-heavy text, as on the original site */
+.heavy {
+  font-weight: 700;
+  -webkit-text-stroke: var(--heavy-stroke) currentColor;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
